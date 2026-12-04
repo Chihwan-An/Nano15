@@ -159,6 +159,146 @@
         "sumsign": 998508.0,
         "sumW": 0.03513889267375703
     },
+    "DYto2L_MLL50to120_HT40to70": {
+        "isMC": 1,
+        "PD": "DYto2L-4Jets_Bin-HT-40to70-MLL-50to120_TuneCP5_13p6TeV_madgraphMLM-pythia8",
+        "xsec_formula": "316.8*1.16217",
+        "xsec": 368.175456,
+        "note": "LO(GenXSec, RunIII2024Summer24) x k(NNLO)=1.16217, MATRIXCrossSectionsat13p6TeV",
+        "nmc": 410493396.0,
+        "sumsign": 410493396.0,
+        "sumW": 623666969726.099
+    },
+    "DYto2L_MLL50to120_HT70to100": {
+        "isMC": 1,
+        "PD": "DYto2L-4Jets_Bin-HT-70to100-MLL-50to120_TuneCP5_13p6TeV_madgraphMLM-pythia8",
+        "xsec_formula": "141.5*1.16217",
+        "xsec": 164.44705499999998,
+        "note": "LO(GenXSec, RunIII2024Summer24) x k(NNLO)=1.16217, MATRIXCrossSectionsat13p6TeV",
+        "nmc": 268137316.0,
+        "sumsign": 268137316.0,
+        "sumW": 236863780167.32947
+    },
+    "DYto2L_MLL50to120_HT100to400": {
+        "isMC": 1,
+        "PD": "DYto2L-4Jets_Bin-HT-100to400-MLL-50to120_TuneCP5_13p6TeV_madgraphMLM-pythia8",
+        "xsec_formula": "180.1*1.16217",
+        "xsec": 209.30681699999997,
+        "note": "LO(GenXSec, RunIII2024Summer24) x k(NNLO)=1.16217, MATRIXCrossSectionsat13p6TeV",
+        "nmc": 396793361.0,
+        "sumsign": 396793361.0,
+        "sumW": 596099804311.3335
+    },
+    "DYto2L_MLL50to120_HT400to800": {
+        "isMC": 1,
+        "PD": "DYto2L-4Jets_Bin-HT-400to800-MLL-50to120_TuneCP5_13p6TeV_madgraphMLM-pythia8",
+        "xsec_formula": "6.81*1.16217",
+        "xsec": 7.914377699999999,
+        "note": "LO(GenXSec, RunIII2024Summer24) x k(NNLO)=1.16217, MATRIXCrossSectionsat13p6TeV",
+        "nmc": 16223572.0,
+        "sumsign": 16223572.0,
+        "sumW": 1160819435.5668411
+    },
+    "DYto2L_MLL50to120_HT800to1500": {
+        "isMC": 1,
+        "PD": "DYto2L-4Jets_Bin-HT-800to1500-MLL-50to120_TuneCP5_13p6TeV_madgraphMLM-pythia8",
+        "xsec_formula": "0.6939*1.16217",
+        "xsec": 0.8064297629999999,
+        "note": "LO(GenXSec, RunIII2024Summer24) x k(NNLO)=1.16217, MATRIXCrossSectionsat13p6TeV",
+        "nmc": 2659044.0,
+        "sumsign": 2659044.0,
+        "sumW": 20932646.321234226
+    },
+    "DYto2L_MLL50to120_HT1500to2500": {
+        "isMC": 1,
+        "PD": "DYto2L-4Jets_Bin-HT-1500to2500-MLL-50to120_TuneCP5_13p6TeV_madgraphMLM-pythia8",
+        "xsec_formula": "0.05061*1.16217",
+        "xsec": 0.058817423699999996,
+        "note": "LO(GenXSec, RunIII2024Summer24) x k(NNLO)=1.16217, MATRIXCrossSectionsat13p6TeV",
+        "nmc": 1889567.0,
+        "sumsign": 1889567.0,
+        "sumW": 1084303.5956919193
+    },
+    "DYto2L_MLL50to120_HT2500toInf": {
+        "isMC": 1,
+        "PD": "DYto2L-4Jets_Bin-HT-2500-MLL-50to120_TuneCP5_13p6TeV_madgraphMLM-pythia8",
+        "xsec_formula": "0.003442*1.16217",
+        "xsec": 0.00400018914,
+        "note": "LO(GenXSec, RunIII2024Summer24) x k(NNLO)=1.16217, MATRIXCrossSectionsat13p6TeV",
+        "nmc": 984539.0,
+        "sumsign": 984539.0,
+        "sumW": 37273.56312663108
+    },
+    "DYto2L_MLL120toInf_HT40to70": {
+        "isMC": 1,
+        "PD": "DYto2L-4Jets_Bin-HT-40to70-MLL-120_TuneCP5_13p6TeV_madgraphMLM-pythia8",
+        "xsec_formula": "4.589*1.16217",
+        "xsec": 5.33319813,
+        "note": "LO(GenXSec, RunIII2024Summer24) x k(NNLO)=1.16217, MATRIXCrossSectionsat13p6TeV",
+        "nmc": 30009269.0,
+        "sumsign": 30009269.0,
+        "sumW": 695194592.0467796
+    },
+    "DYto2L_MLL120toInf_HT70to100": {
+        "isMC": 1,
+        "PD": "DYto2L-4Jets_Bin-HT-70to100-MLL-120_TuneCP5_13p6TeV_madgraphMLM-pythia8",
+        "xsec_formula": "2.202*1.16217",
+        "xsec": 2.55909834,
+        "note": "LO(GenXSec, RunIII2024Summer24) x k(NNLO)=1.16217, MATRIXCrossSectionsat13p6TeV",
+        "nmc": 18785855.0,
+        "sumsign": 18785855.0,
+        "sumW": 273843518.52011967
+    },
+    "DYto2L_MLL120toInf_HT100to400": {
+        "isMC": 1,
+        "PD": "DYto2L-4Jets_Bin-HT-100to400-MLL-120_TuneCP5_13p6TeV_madgraphMLM-pythia8",
+        "xsec_formula": "3.365*1.16217",
+        "xsec": 3.91070205,
+        "note": "LO(GenXSec, RunIII2024Summer24) x k(NNLO)=1.16217, MATRIXCrossSectionsat13p6TeV",
+        "nmc": 18974607.0,
+        "sumsign": 18974607.0,
+        "sumW": 586525118.1059303
+    },
+    "DYto2L_MLL120toInf_HT400to800": {
+        "isMC": 1,
+        "PD": "DYto2L-4Jets_Bin-HT-400to800-MLL-120_TuneCP5_13p6TeV_madgraphMLM-pythia8",
+        "xsec_formula": "0.1733*1.16217",
+        "xsec": 0.201404061,
+        "note": "LO(GenXSec, RunIII2024Summer24) x k(NNLO)=1.16217, MATRIXCrossSectionsat13p6TeV",
+        "nmc": 1775774.0,
+        "sumsign": 1775774.0,
+        "sumW": 3739594.3267149925
+    },
+    "DYto2L_MLL120toInf_HT800to1500": {
+        "isMC": 1,
+        "PD": "DYto2L-4Jets_Bin-HT-800to1500-MLL-120_TuneCP5_13p6TeV_madgraphMLM-pythia8",
+        "xsec_formula": "0.021*1.16217",
+        "xsec": 0.02440557,
+        "note": "LO(GenXSec, RunIII2024Summer24) x k(NNLO)=1.16217, MATRIXCrossSectionsat13p6TeV",
+        "nmc": 949421.0,
+        "sumsign": 949421.0,
+        "sumW": 241668.0318439901
+    },
+    "DYto2L_MLL120toInf_HT1500to2500": {
+        "isMC": 1,
+        "PD": "DYto2L-4Jets_Bin-HT-1500to2500-MLL-120_TuneCP5_13p6TeV_madgraphMLM-pythia8",
+        "xsec_formula": "0.001685*1.16217",
+        "xsec": 0.00195825645,
+        "note": "LO(GenXSec, RunIII2024Summer24) x k(NNLO)=1.16217, MATRIXCrossSectionsat13p6TeV",
+        "nmc": 999402.0,
+        "sumsign": 999402.0,
+        "sumW": 19915.698334643617
+    },
+    "DYto2L_MLL120toInf_HT2500toInf": {
+        "isMC": 1,
+        "PD": "DYto2L-4Jets_Bin-HT-2500-MLL-120_TuneCP5_13p6TeV_madgraphMLM-pythia8",
+        "xsec_formula": "0.0001224*1.16217",
+        "xsec": 0.00014224960799999998,
+        "note": "LO(GenXSec, RunIII2024Summer24) x k(NNLO)=1.16217, MATRIXCrossSectionsat13p6TeV",
+        "nmc": 1026591.0,
+        "sumsign": 1026591.0,
+        "sumW": 1435.0619800965069
+    },
     "WtoLNu_1J": {
         "isMC": 1,
         "PD": "WtoLNu-4Jets_Bin-1J_TuneCP5_13p6TeV_madgraphMLM-pythia8",
@@ -374,6 +514,126 @@
         "nmc": 9659513.0,
         "sumsign": 9659513.0,
         "sumW": 44.95887022568013
+    },
+    "WtoLNu_MLNu0to120_HT40to100": {
+        "isMC": 1,
+        "PD": "WtoLNu-4Jets_Bin-HT-40to100-MLNu-0to120_TuneCP5_13p6TeV_madgraphMLM-pythia8",
+        "xsec_formula": "4208*1.14975",
+        "xsec": 4838.148,
+        "note": "LO(GenXSec, RunIII2024Summer24) x k(NNLO)=1.14975, MATRIXCrossSectionsat13p6TeV",
+        "nmc": 361395701.0,
+        "sumsign": 361395701.0,
+        "sumW": 7982193041334.104
+    },
+    "WtoLNu_MLNu0to120_HT100to400": {
+        "isMC": 1,
+        "PD": "WtoLNu-4Jets_Bin-HT-100to400-MLNu-0to120_TuneCP5_13p6TeV_madgraphMLM-pythia8",
+        "xsec_formula": "1635*1.14975",
+        "xsec": 1879.8412500000002,
+        "note": "LO(GenXSec, RunIII2024Summer24) x k(NNLO)=1.14975, MATRIXCrossSectionsat13p6TeV",
+        "nmc": 375281609.0,
+        "sumsign": 375281609.0,
+        "sumW": 4998198517232.842
+    },
+    "WtoLNu_MLNu0to120_HT400to800": {
+        "isMC": 1,
+        "PD": "WtoLNu-4Jets_Bin-HT-400to800-MLNu-0to120_TuneCP5_13p6TeV_madgraphMLM-pythia8",
+        "xsec_formula": "59.61*1.14975",
+        "xsec": 68.5365975,
+        "note": "LO(GenXSec, RunIII2024Summer24) x k(NNLO)=1.14975, MATRIXCrossSectionsat13p6TeV",
+        "nmc": 124386168.0,
+        "sumsign": 124386168.0,
+        "sumW": 78074196953.66876
+    },
+    "WtoLNu_MLNu0to120_HT800to1500": {
+        "isMC": 1,
+        "PD": "WtoLNu-4Jets_Bin-HT-800to1500-MLNu-0to120_TuneCP5_13p6TeV_madgraphMLM-pythia8",
+        "xsec_formula": "6.028*1.14975",
+        "xsec": 6.930693,
+        "note": "LO(GenXSec, RunIII2024Summer24) x k(NNLO)=1.14975, MATRIXCrossSectionsat13p6TeV",
+        "nmc": 15283623.0,
+        "sumsign": 15283623.0,
+        "sumW": 1057966211.0422058
+    },
+    "WtoLNu_MLNu0to120_HT1500to2500": {
+        "isMC": 1,
+        "PD": "WtoLNu-4Jets_Bin-HT-1500to2500-MLNu-0to120_TuneCP5_13p6TeV_madgraphMLM-pythia8",
+        "xsec_formula": "0.451*1.14975",
+        "xsec": 0.5185372500000001,
+        "note": "LO(GenXSec, RunIII2024Summer24) x k(NNLO)=1.14975, MATRIXCrossSectionsat13p6TeV",
+        "nmc": 15480230.0,
+        "sumsign": 15480230.0,
+        "sumW": 78109566.04624939
+    },
+    "WtoLNu_MLNu0to120_HT2500toInf": {
+        "isMC": 1,
+        "PD": "WtoLNu-4Jets_Bin-HT-2500-MLNu-0to120_TuneCP5_13p6TeV_madgraphMLM-pythia8",
+        "xsec_formula": "0.03092*1.14975",
+        "xsec": 0.03555027,
+        "note": "LO(GenXSec, RunIII2024Summer24) x k(NNLO)=1.14975, MATRIXCrossSectionsat13p6TeV",
+        "nmc": 13634921.0,
+        "sumsign": 13634921.0,
+        "sumW": 4544026.161401957
+    },
+    "WtoLNu_MLNu120toInf_HT40to100": {
+        "isMC": 1,
+        "PD": "WtoLNu-4Jets_Bin-HT-40to100-MLNu-120_TuneCP5_13p6TeV_madgraphMLM-pythia8",
+        "xsec_formula": "20.58*1.14975",
+        "xsec": 23.661855,
+        "note": "LO(GenXSec, RunIII2024Summer24) x k(NNLO)=1.14975, MATRIXCrossSectionsat13p6TeV",
+        "nmc": 43791645.0,
+        "sumsign": 43791645.0,
+        "sumW": 4976994210.071297
+    },
+    "WtoLNu_MLNu120toInf_HT100to400": {
+        "isMC": 1,
+        "PD": "WtoLNu-4Jets_Bin-HT-100to400-MLNu-120_TuneCP5_13p6TeV_madgraphMLM-pythia8",
+        "xsec_formula": "10.28*1.14975",
+        "xsec": 11.81943,
+        "note": "LO(GenXSec, RunIII2024Summer24) x k(NNLO)=1.14975, MATRIXCrossSectionsat13p6TeV",
+        "nmc": 22905968.0,
+        "sumsign": 22905968.0,
+        "sumW": 2113632319.7571487
+    },
+    "WtoLNu_MLNu120toInf_HT400to800": {
+        "isMC": 1,
+        "PD": "WtoLNu-4Jets_Bin-HT-400to800-MLNu-120_TuneCP5_13p6TeV_madgraphMLM-pythia8",
+        "xsec_formula": "0.5232*1.14975",
+        "xsec": 0.6015492,
+        "note": "LO(GenXSec, RunIII2024Summer24) x k(NNLO)=1.14975, MATRIXCrossSectionsat13p6TeV",
+        "nmc": 14880703.0,
+        "sumsign": 14880703.0,
+        "sumW": 92307006.55374527
+    },
+    "WtoLNu_MLNu120toInf_HT800to1500": {
+        "isMC": 1,
+        "PD": "WtoLNu-4Jets_Bin-HT-800to1500-MLNu-120_TuneCP5_13p6TeV_madgraphMLM-pythia8",
+        "xsec_formula": "0.06217*1.14975",
+        "xsec": 0.07147995750000001,
+        "note": "LO(GenXSec, RunIII2024Summer24) x k(NNLO)=1.14975, MATRIXCrossSectionsat13p6TeV",
+        "nmc": 12681807.0,
+        "sumsign": 12681807.0,
+        "sumW": 9525906.797299325
+    },
+    "WtoLNu_MLNu120toInf_HT1500to2500": {
+        "isMC": 1,
+        "PD": "WtoLNu-4Jets_Bin-HT-1500to2500-MLNu-120_TuneCP5_13p6TeV_madgraphMLM-pythia8",
+        "xsec_formula": "0.004955*1.14975",
+        "xsec": 0.005697011250000001,
+        "note": "LO(GenXSec, RunIII2024Summer24) x k(NNLO)=1.14975, MATRIXCrossSectionsat13p6TeV",
+        "nmc": 15097108.0,
+        "sumsign": 15097108.0,
+        "sumW": 892268.0384725779
+    },
+    "WtoLNu_MLNu120toInf_HT2500toInf": {
+        "isMC": 1,
+        "PD": "WtoLNu-4Jets_Bin-HT-2500-MLNu-120_TuneCP5_13p6TeV_madgraphMLM-pythia8",
+        "xsec_formula": "0.0003782*1.14975",
+        "xsec": 0.00043483545,
+        "note": "LO(GenXSec, RunIII2024Summer24) x k(NNLO)=1.14975, MATRIXCrossSectionsat13p6TeV",
+        "nmc": 14086002.0,
+        "sumsign": 14086002.0,
+        "sumW": 59132.02971884888
     },
     "TTLJ_powheg": {
         "isMC": 1,
